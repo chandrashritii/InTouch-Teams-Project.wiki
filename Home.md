@@ -17,6 +17,14 @@ Include a chat feature in your application where meeting participants can share 
 - Start the conversation before the meeting
 
 
+### Why is InTouch Teams different?
+
+- **Extensible** - Built with minimal dependencies and with its database hosted on Firebase, the application is highly extensible and features can easily be integrated without worrying about server overloading for video calls
+- **Adaptable** - The code is compartmentalized, i.e it is broken into components. Changing any feature is an efficient process with an assurance that no other component will be impacted directly.
+- **Easy Integrations** - InTouch, as a platform, can be integrated into any organization's architecture as a microservice. Credits to the agile way of development.
+- **Easy UI** - The UI is built with React Suite components, keeping the CSS to minimal which greatly increases site loading time, execution time, memory consumption
+- **Hosted Database** - The database for the application is hosted on Firebase, making the application much more efficient and lightweight, decreasing the Database Throughput, and Database Response Time and increasing the Average response time.
+
 ### **Developing with Agile Methodology**
 
 - As advised by my mentors, I divided the month long timeline into 4 sprints, spanning over a week each. The sprints were divided based on the envisioned project flow - Research, Basic Functional Prototype development, Feature Integration, and Adopt phase.
@@ -40,8 +48,9 @@ Include a chat feature in your application where meeting participants can share 
 
 - In the third sprint, I decided to add User Authentication and Group chats to the application, enabling users to have access to a complete platform which they can use to both, chat and video call with ease. 
 
-            * Having kept my video call server separate, I was free to build the dashboard with React without worrying about server overloading. To enable code grouping, I utilized React Suite Components which gave me full leeway to customize my UI with in **limited code** and without **deep nesting**. I worked the agile way and built each feature into separate components which could easily be integrated, edited or reversed as and when needed.
-            * I followed the **DRY (Don't repeat yourself)** principle and wrote global React contexts to efficiently store user details, profiles, room and chat history to avoid having to locally regurgitate the same data every time. Post that, I hosted my database on Firebase, making use of its Realtime Database feature to efficiently store user profiles, media files and avatars
+
+     * **Frontend** - Having kept my video call server separate, I was free to build the dashboard with React without worrying about server overloading. To enable code   grouping, I utilized React Suite Components which gave me full leeway to customize my UI with in **limited code** and without **deep nesting**. I worked the agile way and built each feature into separate components which could easily be integrated, edited or reversed as and when needed.
+     * **Backend** - I followed the **DRY (Don't repeat yourself)** principle and wrote global React contexts to efficiently store user details, profiles, room and chat history to avoid having to locally regurgitate the same data every time. Post that, I hosted my database on Firebase, making use of its Realtime Database feature to efficiently store user profiles, media files and avatars
 
 - I worked on developing my envisioned list of features to the chat rooms, including but not limited to audio recordings, emojis, file sharing, room information, user profiles, user avatars, unlimited rooms, chat history, admin privileges, browser notifications etc.
 - I also added a recording feature to the video call application, wherein a user could record the meeting and save the recording on his local system.
@@ -50,3 +59,4 @@ Include a chat feature in your application where meeting participants can share 
 
 - In the fourth sprint, the Microsoft AceHacker Team announced the Adopt Challenge, which went against my initial idea of keeping the chat secure. I adopted the agile hat and spent the first day rethinking my user flow. I decided to split my users into two groups, Guests and Users. Guests would have access to a secure chat whereas Authenticated Users will be able to access chat with persistent history. I ran this past my mentors and after their approval, I decided working on the same.
 - Introducing the chat component into my Video call feature was easy because of the chat component's independence from the rest of the user dashboard, thanks to the agile way of development. I implemented conditional rendering for the chat component based on the user's authentication status and the application was good to go. Users could now access the chat before, during and after the video call. Additionally, someone who hasn't joined the video call could access the chat as well.
+
