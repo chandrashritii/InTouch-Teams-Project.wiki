@@ -7,7 +7,7 @@
 - **Extensible** - Built with minimal dependencies and with its database hosted on Firebase, the application is highly extensible and features can easily be integrated without worrying about server overloading for video calls
 - **Adaptable** - The code is compartmentalized, i.e it is broken into components. Changing any feature is an efficient process with an assurance that no other component will be impacted directly.
 - **Easy Integrations** - InTouch, as a platform, can be integrated into any organization's architecture as a microservice. Credits to the agile way of development.
-- **Easy UI** - The UI is built with React Suite components, keeping the CSS to minimal which greatly increases site loading time, execution time, memory consumption
+- **Painless UI** - The UI is built with React Suite components, keeping the CSS to minimal which greatly increases site loading time, execution time, memory consumption
 - **Hosted Database** - The database for the application is hosted on Firebase, making the application much more efficient and lightweight, decreasing the Database Throughput, and Database Response Time and increasing the Average response time.
 - **CI/CD** - Deployed on Heroku with a fully functioning CI/CD pipeline, thus enforcing the Agile Methodology
 
