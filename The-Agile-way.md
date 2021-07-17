@@ -4,7 +4,7 @@
 
 ### Why is InTouch Teams different?
 
-- **Extensible** - Built with minimal dependencies and with its database hosted on Firebase, the application is highly extensible and features can easily be integrated without worrying about server overloading for video calls
+- **Extensible** - The chat engine and videocall feature is built from scratch and with minimal dependencies. Additionally, it's database is hosted on Firebase. This makes the application highly extensible, i.e features can easily be integrated without worrying about interdependency between components, customization limits, and server overloading for video calls.
 - **Adaptable** - The code is compartmentalized, i.e it is broken into components. Changing any feature is an efficient process with an assurance that no other component will be impacted directly.
 - **Easy Integrations** - InTouch, as a platform, can be integrated into any organization's architecture as a microservice. Credits to the agile way of development.
 - **Painless UI** - The UI is built with React Suite components, keeping the CSS to minimal which greatly increases site loading time, execution time, memory consumption
@@ -59,6 +59,5 @@ Include a chat feature in your application where meeting participants can share 
 
 #### Fourth Sprint
 
-- In the fourth sprint, the Microsoft AceHacker Team announced the Adopt Challenge, which went against my initial idea of keeping the chat secure. I adopted the agile hat and spent the first day rethinking my user flow. I decided to split my users into two groups, Guests and Users. Guests would have access to a secure chat whereas Authenticated Users will be able to access chat with persistent history. I ran this past my mentors and after their approval, I decided working on the same.
+- In the fourth sprint, the Microsoft AceHacker Team announced the Adopt Challenge, which went against my initial idea of keeping the chat secure. I adopted the agile hat and spent the first day rethinking my user flow. I decided to split my users into two groups, Guests and Users. Guests would have access to a secure chat whereas Authenticated Users will be able to access chat with persistent history. I ran this past my mentors and after their approval, I started working on the same.
 - Introducing the chat component into my Video call feature was easy because of the chat component's independence from the rest of the user dashboard, thanks to the agile way of development. I implemented conditional rendering for the chat component based on the user's authentication status and the application was good to go. Users could now access the chat before, during and after the video call. Additionally, someone who hasn't joined the video call could access the chat as well.
-
